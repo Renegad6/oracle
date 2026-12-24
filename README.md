@@ -17,7 +17,12 @@ oracle-xe
 
 La base de datos queda disponible en `localhost:1521`, con el servicio `XEPDB1`.
 El usuario `SYSTEM` usa la contraseña configurada en `.env`. Los datos se conservan
-en el volumen Docker `oracle_data`.
+en `./oradata`, una carpeta del filesystem del Codespace montada en el contenedor;
+la carpeta está excluida de Git.
+
+Si ya usabas la configuración anterior, sus datos siguen en el volumen Docker
+`oracle_data`, pero no se copian automáticamente a `./oradata`. No borres ese
+volumen hasta haber migrado los datos que necesites.
 
 Para comprobar el arranque y ver los registros:
 

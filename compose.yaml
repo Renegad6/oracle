@@ -8,8 +8,5 @@ services:
     ports:
       - "1521:1521"
     volumes:
-      - oracle_data:/opt/oracle/oradata
+      - ./oradata:/opt/oracle/oradata
     shm_size: 1g
-
-volumes:
-  oracle_data:
