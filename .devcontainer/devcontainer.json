@@ -1,0 +1,17 @@
+{
+  "name": "Oracle Devspace",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "devspace",
+  "workspaceFolder": "/workspaces/oracle",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspaces/oracle,type=bind,consistency=cached",
+  "postCreateCommand": "bash connect-oracle.sh",
+  "remoteUser": "vscode",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.vscode-sqltools",
+        "mtxr.sqltools-driver-oracle"
+      ]
+    }
+  }
+}

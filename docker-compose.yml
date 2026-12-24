@@ -1,0 +1,23 @@
+services:
+  devspace:
+    image: mcr.microsoft.com/devcontainers/base:ubuntu
+    container_name: devspace
+    tty: true
+    stdin_open: true
+    volumes:
+      - ..:/workspaces/oracle:cached
+      - /var/run/docker.sock:/var/run/docker.sock
+    working_dir: /workspaces/oracle
+    command: sleep infinity
+
+  oracle-xe:
+    image: wnameless/oracle-xe-11g-r2
+    container_name: oracle-xe
+    restart: unless-stopped
+    environment:
+      ORACLE_PASSWORD: ${ORACLE_PASSWORD:?Set ORACLE_PASSWORD in .env}
+    ports:
+      - "1521:1521"
+    volumes:
+      - ./oradata:/u01/app/oracle/oradata
+    shm_size: 1g
