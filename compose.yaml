@@ -1,6 +1,7 @@
 services:
   oracle-xe:
-    image: gvenzl/oracle-xe:21-slim
+    #image: gvenzl/oracle-xe:21-slim
+    image: wnameless/oracle-xe-11g-r2
     container_name: oracle-xe
     restart: unless-stopped
     environment:
