@@ -1,0 +1,8 @@
+{
+  "name": "Oracle XE",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "workspace",
+  "workspaceFolder": "/workspace",
+  "forwardPorts": [1521],
+  "shutdownAction": "stopCompose"
+}
