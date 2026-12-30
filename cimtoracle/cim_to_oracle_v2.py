@@ -3,7 +3,7 @@
 import csv, re
 from collections import defaultdict
 from pathlib import Path
-B=Path.home()/'cim_export'
+B=Path(__file__).resolve().parent/'csv'
 def load(t):
     with (B/(t+'.csv')).open(encoding='utf-8-sig',newline='') as f:return list(csv.DictReader(f))
 obj=load('t_object'); att=load('t_attribute'); con=load('t_connector')
@@ -47,6 +47,10 @@ for i,o in normal.items():
         if a['Stereotype']=='enum':continue
         for raw,typ in expand(a):
             col=re.sub('[^A-Z0-9_]','_',raw.upper())[:30]
+            if col in seen:
+                import hashlib
+                digest=hashlib.sha1(raw.encode()).hexdigest()[:8].upper()
+                col=col[:21]+'_'+digest
             if col in seen:
                 warnings.append('Columna duplicada: '+t+'.'+col);continue
             seen.add(col);cols.append(col+' '+typ)

@@ -1,0 +1,303 @@
+Package_ID,Name,Parent_ID,CreatedDate,ModifiedDate,Notes,ea_guid,XMLPath,IsControlled,LastLoadDate,LastSaveDate,Version,Protected,PkgOwner,UMLVersion,UseDTD,LogXML,CodePath,Namespace,TPos,PackageFlags,BatchSave,BatchLoad
+1,"Model",0,,,,"{6952FF0A-7BCE-4b37-88F7-399320BB07D0}",,0,"10/04/13 08:37:04",,,0,,,0,0,,,,"CRC=baa334ac;",,
+2,"TC57CIM",1,"05/08/08 00:00:00","02/14/17 09:48:48","Top package for IEC TC57 CIM.","{39AA7E64-A03A-4934-AF09-E74943F7E6C0}",,0,"07/11/08 17:11:04","07/11/08 17:11:04",,0,,,0,0,,,2,"CRC=84c3329f;",0,0
+816,"IEC61970",2,"06/15/08 21:38:56","06/15/08 21:38:56","Top package for IEC 61970.
+","{21D32832-FF64-4213-B81C-55ACE35EEBFF}",,0,"06/15/08 21:38:56","06/15/08 21:38:56",,0,,,0,0,,,1,"CRC=829b6d5b;",0,0
+817,"DocBase",930,"05/07/11 00:00:00","03/09/19 13:37:51","This package contains example documentation diagrams not intended to be documented in IEC61970-301 with the rest of the normative packages.  The diagrams within this package are individually included in this document.","{9595963E-B478-4f81-8DE5-EBF73E630358}",,0,"03/02/12 09:33:34","03/02/12 09:33:34","1.0",0,,,0,0,,,20,,0,0
+818,"Domain",930,"06/15/08 21:38:58","01/14/19 16:30:54","The domain package defines primitive datatypes that are used by classes in other packages. Stereotypes are used to describe the datatypes. The following stereotypes are defined:
+&lt;&lt;enumeration&gt;&gt; A list of permissible constant values.
+&lt;&lt;Primitive&gt;&gt; The most basic data types used to compose all other data types.
+&lt;&lt;CIMDatatype&gt;&gt; A datatype that contains a value attribute, an optional unit of measure and a unit multiplier. The unit and multiplier may be specified as a static variable initialized to the allowed value.
+&lt;&lt;Compound&gt;&gt; A composite of Primitive, enumeration, CIMDatatype or other Compound classes, as long as the Compound classes do not recurse.
+For all datatypes both positive and negative values are allowed unless stated otherwise for a particular datatype. 
+","{0134E45C-F32A-4522-A725-E07B0AE4CB57}",,0,"06/15/08 21:38:58","06/15/08 21:38:58",,0,,,0,0,,,1,,0,0
+819,"Core",930,"06/15/08 21:38:57","06/15/08 21:38:57","Contains the core PowerSystemResource and ConductingEquipment entities shared by all applications plus common collections of those entities. Not all applications require all the Core entities.  This package does not depend on any other package except the Domain package, but most of the other packages have associations and generalizations that depend on it.","{6A503B72-6E15-4cd1-B92D-DDF6D14DBE29}",,0,"06/15/08 21:38:57","06/15/08 21:38:57",,0,,,0,0,,,2,,0,0
+820,"DiagramLayout",930,"08/05/10 00:00:00","12/20/18 15:55:42","This package describes diagram layout. This describes how objects are arranged in a coordinate system rather than how they are rendered.","{BD6471E7-9929-4251-A731-BB65A6ABD2BF}",,0,"12/07/10 16:47:09","12/07/10 16:47:09","1.0",0,,,0,0,,,11,,0,0
+821,"OperationalLimits",930,"06/17/08 00:00:00","06/17/08 00:00:00","This package models a specification of limits associated with equipment and other operational entities.
+","{CCAAF4EA-4C50-4438-86F9-63852950B3CA}",,0,"07/11/08 17:11:34","07/11/08 17:11:34","1.0",0,,,0,0,,,12,,0,0
+822,"Topology",930,"06/15/08 21:39:09","12/20/18 15:58:59","An extension to the Core Package that, in association with the Terminal class, models Connectivity, that is the physical definition of how equipment is connected together. In addition it models Topology, that is the logical definition of how equipment is connected via closed switches. The Topology definition is independent of the other electrical characteristics.","{E44AA599-D1DD-4d0c-8487-AE8BE9E6FEEB}",,0,"06/15/08 21:39:09","06/15/08 21:39:09",,0,,,0,0,,,10,,0,0
+823,"Wires",930,"06/15/08 21:39:09","06/15/08 21:39:09","An extension to the Core and Topology package that models information on the electrical characteristics of Transmission and Distribution networks. This package is used by network applications such as State Estimation, Load Flow and Optimal Power Flow.  ","{6C99E9CA-2035-4035-B77F-9217E17D86F4}",,0,"06/15/08 21:39:09","06/15/08 21:39:09",,0,,,0,0,,,3,,0,0
+824,"Generation",930,"06/15/08 21:39:03","03/20/19 18:30:30","This package contains packages that have information for Unit Commitment and Economic Dispatch of hydro and thermal generating units, Load Forecasting, Automatic Generation Control, and unit modeling for Training Simulation.","{6B50A1FD-22E9-4abc-B0B7-F46BBD8B33AE}",,0,"06/15/08 21:39:03","06/15/08 21:39:03",,0,,,0,0,,,5,,0,0
+825,"GenerationTrainingSimulation",824,"06/15/08 21:39:03","03/18/19 17:29:50","The GenerationTrainingSimululation package contains prime movers, such as turbines and boilers, which are needed for simulation and educational purposes. ","{D3C36399-A1D6-4491-A975-06B94A5A1258}",,0,"06/15/08 21:39:03","06/15/08 21:39:03",,0,,,0,0,,,1,,0,0
+826,"Production",824,"06/15/08 21:39:04","06/15/08 21:39:04","The production package is responsible for classes which describe various kinds of generators. These classes also provide production costing information which is used to economically allocate demand among committed units and calculate reserve quantities.","{39719C4D-64F6-4704-8202-8CAEF5179709}",,0,"06/15/08 21:39:04","06/15/08 21:39:04",,0,,,0,0,,,2,,0,0
+827,"LoadModel",930,"06/15/08 21:39:07","03/18/19 21:11:14","This package is responsible for modelling the energy consumers and the system load as curves and associated curve data. Special circumstances that may affect the load, such as seasons and day types, are also included here.
+
+This information is used by Load Forecasting and Load Management.","{427D9D64-CDA2-4070-AAC6-04A32F290872}",,0,"06/15/08 21:39:07","06/15/08 21:39:07",,0,,,0,0,,,4,,0,0
+829,"AuxiliaryEquipment",930,"09/29/10 00:00:00","03/18/19 21:25:57","Contains equipment which is not normal conducting equipment such as sensors, fault locators, and surge protectors.  These devices do not define power carrying topological connections as conducting equipment, but are associated to terminals of other conducting equipment.
+
+","{FF7DBBED-8801-4db6-A94B-3AE5E6FFFE95}",,0,"03/02/12 09:33:40","03/02/12 09:33:40","1.0",0,,,0,0,,,8,,0,0
+830,"Protection",930,"06/15/08 21:39:09","06/15/08 21:39:09","An extension to the Core and Wires packages that models information for protection equipment such as relays. These entities are used within training simulators and distribution network fault location applications.","{3F02E213-ECF8-4f14-9AD5-D4A252FE300A}",,0,"06/15/08 21:39:09","06/15/08 21:39:09",,0,,,0,0,,,16,,0,0
+831,"Equivalents",930,"06/15/08 21:39:03","06/15/08 21:39:03","The equivalents package models equivalent networks.","{32F75AB7-7839-4933-BE8C-F162A464FE41}",,0,"06/15/08 21:39:03","06/15/08 21:39:03",,0,,,0,0,,,7,,0,0
+832,"Meas",930,"06/15/08 21:39:07","06/15/08 21:39:07","Contains entities that describe dynamic measurement data exchanged between applications.","{6B58A5C3-5CC1-4320-A9D3-2CABB8F9399E}",,0,"06/15/08 21:39:07","06/15/08 21:39:07",,0,,,0,0,,,9,,0,0
+833,"SCADA",930,"06/15/08 21:39:09","06/15/08 21:39:09","Contains entities to model information used by Supervisory Control and Data Acquisition (SCADA) applications. Supervisory control supports operator control of equipment, such as opening or closing a breaker. Data acquisition gathers telemetered data from various sources.  The subtypes of the Telemetry entity deliberately match the UCA and IEC 61850 definitions. 
+This package also supports alarm presentation but it is not expected to be used by other applications.","{C397A471-682D-4757-89C3-C65DCE1842A7}",,0,"06/15/08 21:39:09","06/15/08 21:39:09",,0,,,0,0,,,18,,0,0
+834,"ControlArea",930,"06/18/08 00:00:00","06/18/08 00:00:00","The ControlArea package models area specifications which can be used for a variety of purposes.  The package as a whole models potentially overlapping control area specifications for the purpose of actual generation control, load forecast area load capture, or powerflow based analysis.
+","{3A4198A2-F8DC-4ff1-B669-3064688AF4DD}",,0,"07/11/08 17:11:25","07/11/08 17:11:25","1.0",0,,,0,0,,,13,,0,0
+835,"Contingency",930,"11/19/08 00:00:00","11/19/08 00:00:00","Contingencies to be studied.","{5AFF4730-5CFE-48e6-961A-077143DE2082}",,0,"03/02/12 09:33:41","03/02/12 09:33:41","1.0",0,,,0,0,,,14,,0,0
+836,"StateVariables",930,"06/22/08 00:00:00","06/22/08 00:00:00","State variables for analysis solutions such as powerflow.","{968842F7-ED9B-4b20-A08E-C8ECAAC5DB25}",,0,"07/11/08 17:11:35","07/11/08 17:11:35","1.0",0,,,0,0,,,15,,0,0
+930,"Base",816,"03/26/12 16:47:04","03/08/19 10:26:31","Content of the base CIM published as IEC 61970-301.","{20A2C6D8-4765-466f-AD75-5E1B3CAF4E8D}",,0,,,"1.0",0,,,0,0,,,1,,,
+956,"DC",930,"04/20/12 14:54:45","01/27/13 22:51:26","This package contains model for direct current equipment and controls.","{6CA575E7-020B-40d8-B841-027BF8B51BE9}",,0,"04/20/12 15:48:20","04/20/12 15:48:20","1.0",0,,,0,0,,,6,"CRC=13923e34;",0,0
+1402,"DetailedDiagrams",956,"10/30/12 11:48:59","10/30/12 11:48:59","This package contains instances used in instance diagrams for DC sample modelling.","{AA9F7D9F-530C-495f-B9C0-42FCE7699AAA}",,0,"12/06/12 18:26:50","12/06/12 18:26:50","1.0",0,,,0,0,,,1,,0,0
+1403,"DocDC",956,"11/21/12 11:15:32","01/28/13 20:24:41","This package contains diagrams that will not be printed from the package context (within DC package), but you can and should use diagram placeholders in the 61970-301 template for documentation of examples and comments on modelling principles.","{EF6D1D39-2542-4779-9A28-92713646EFF1}",,0,"12/06/12 18:26:50","12/06/12 18:26:50","1.0",0,,,0,0,,,2,,0,0
+1592,"Faults",930,"10/04/13 16:09:43","12/20/18 15:04:45","The package describes faults that may happen to conducting equipment, e.g. tree falling on a power line.","{59BC9A2E-B8E4-4c5f-B1D8-2C6502296346}",,0,,,"1.0",0,,,0,0,,,17,,,
+1747,"InfIEC61970",816,"11/08/09 00:00:00","06/05/13 10:22:28","This package and its subpackages contain informative (unstable) elements of the model, expected to evolve a lot or to be removed, and not published as IEC document yet. Some portions of it will be reworked and moved to normative packages as the need arises, and some portions may be removed.
+WG13 does not generate documentation for this informative portion of the model.
+","{D2DD87AA-AF0C-477c-8E65-69D543D76521}",,0,"03/02/12 09:33:41","03/02/12 09:33:41","1.0",0,,,0,0,,,4,"CRC=2b931102;",0,0
+1748,"InfGenericDataset",1969,"04/29/14 08:49:35","12/15/14 08:15:27","Generic descriptions of how domain data participates in datasets and alternate datasets.","{5FD5E78B-B7CC-4b39-9FFD-6B6E4EBF8643}",,0,"04/30/14 07:39:54","04/30/14 07:39:54","1.0",0,,,0,0,,,2,,0,0
+1756,"InfGenericDatasetInstanceDiagrams",1748,"12/16/14 10:52:39","12/16/14 10:59:17",,"{CD702721-8184-4957-8ABC-79520200E26C}",,0,"11/12/15 16:34:05","11/12/15 16:34:05","1.0",0,,,0,0,,,2,,0,0
+1757,"InfGenericDatasetInstanceExamples",1748,"12/16/14 10:52:01","12/16/14 10:59:20",,"{7CFE14A2-3220-45f8-A8EA-3ED0AA2C73CC}",,0,"11/12/15 16:34:06","11/12/15 16:34:06","1.0",0,,,0,0,,,3,,0,0
+1758,"ApplyChangeModelOperationExample",1757,"08/26/14 19:01:37","12/16/14 10:53:21",,"{82481315-660B-40e8-82EE-21725C272FB0}",,0,"09/15/14 09:15:48","09/15/14 09:15:48","1.0",0,,,0,0,,,1,,0,0
+1759,"CustomModelOperationExample",1757,"08/25/14 11:37:29","12/16/14 10:53:21",,"{35746CC7-FC24-49f5-8149-1631010B9CA1}",,0,"09/15/14 09:15:48","09/15/14 09:15:48","1.0",0,,,0,0,,,2,,0,0
+1760,"PrimitiveIncrementals",1757,"12/01/14 10:11:15","12/16/14 10:53:21",,"{07C99211-F3E6-4b7a-8AE4-EE527AF13800}",,0,"11/12/15 16:34:06","11/12/15 16:34:06","1.0",0,,,0,0,,,3,,0,0
+1761,"create",1760,"08/11/14 09:34:54","12/09/14 10:17:57",,"{B2E8D89B-68AF-40ca-979C-92A07DA25461}",,0,"08/25/14 11:11:18","08/25/14 11:11:18","1.0",0,,,0,0,,,1,,0,0
+1762,"delTyped",1760,"08/11/14 12:25:10","12/09/14 10:25:44",,"{4CB80B91-6938-4cfa-B6C2-37F8F6DC3483}",,0,"08/25/14 11:11:19","08/25/14 11:11:19","1.0",0,,,0,0,,,2,,0,0
+1763,"delUntyped",1760,"08/11/14 09:29:32","12/09/14 10:20:28",,"{54F969F0-D4AB-4e13-918B-4BAC81DA2FCD}",,0,"08/25/14 11:11:19","08/25/14 11:11:19","1.0",0,,,0,0,,,3,,0,0
+1764,"modPrecondition",1760,"08/11/14 10:18:04","12/09/14 10:28:40","Describes a modification with preconditions.","{D35DAB4F-42B0-4f77-8B1E-E5E436C5A74F}",,0,"08/25/14 11:11:20","08/25/14 11:11:20","1.0",0,,,0,0,,,4,,0,0
+1765,"modUpdateOnly",1760,"11/17/14 11:49:13","12/09/14 10:28:13",,"{3EAA9A5D-E13E-4deb-9D0D-27AEC060667C}",,0,"11/12/15 16:34:07","11/12/15 16:34:07","1.0",0,,,0,0,,,5,,0,0
+1766,"InstanceExampleTopology",1757,"12/17/14 12:27:24","03/08/19 10:47:52",,"{F989484F-3FC5-4783-B828-5B4F13A41DD0}",,0,"12/18/14 11:00:36","12/18/14 11:00:36","1.0",0,,,0,0,,,4,,0,0
+1767,"registry",1757,"08/11/14 09:32:50","12/16/14 10:53:21",,"{CE45DA1A-7A8A-405b-B1FC-06E65D27AF70}",,0,"08/25/14 11:11:25","08/25/14 11:11:25","1.0",0,,,0,0,,,5,,0,0
+1771,"InfSIPS",1747,"05/27/13 18:39:14","03/08/19 10:46:51","System Integrity Protection Schemes (SIPS) (IEC terminology). Other names used are: Remedial Action Schemes (RAS) or System Protection Schemes (SPS).","{BB903AB3-D08C-4d30-A5AE-E3FA868711FA}",,0,"10/04/13 09:01:04","10/04/13 09:01:04","1.0",0,,,0,0,,,5,,0,0
+1772,"InfOperationalLimits",1747,"04/25/11 16:05:57","12/07/11 10:32:08","The description of computed or dynamic limits.
+These classes would likely go into the OperationalLimits package.","{33B38556-EE8E-4641-811C-0BC1AA73C764}",,0,"09/19/11 15:44:08","09/19/11 15:44:08","1.0",0,,,0,0,,,6,,0,0
+1780,"AlternateModels",1969,"12/18/14 12:30:46","07/26/17 15:45:38",,"{6FE4A0B4-282A-41c9-AEB3-11E1155C0840}",,0,"11/12/15 16:34:04","11/12/15 16:34:04","1.0",0,,,0,0,,,1,,0,0
+1781,"NetworkModelFrames",1969,"12/01/14 10:50:00","07/26/17 15:45:48",,"{2C9E3B69-563C-4663-96DD-0E1074BE5F73}",,0,"11/12/15 16:34:04","11/12/15 16:34:04","1.0",0,,,0,0,,,4,,0,0
+1782,"unused",1781,"12/01/14 10:52:25","12/01/14 10:52:25",,"{DC6CD8C2-B2CE-4849-AB47-760BEA0ACA18}",,0,"11/12/15 16:34:05","11/12/15 16:34:05","1.0",0,,,0,0,,,,,0,0
+1783,"NetworkModelProjects",1969,"05/24/13 13:25:38","07/26/17 15:45:52","Defining meta-data for a change set in the functional Power System model.","{0090ED2A-A4A9-40f2-B6AC-02BBFADFE48D}",,0,"11/11/13 15:37:56","11/11/13 15:37:56","1.0",0,,,0,0,,,5,,0,0
+1785,"ModelOperations",1969,"08/25/14 09:44:27","07/26/17 15:45:43",,"{0FA4D827-B897-47bb-9BF8-B514908D372A}",,0,"08/25/14 10:10:14","08/25/14 10:10:14","1.0",0,,,0,0,,,3,,0,0
+1790,"ICCPConfiguration",930,"10/25/12 22:03:15","03/08/19 10:37:57","This package models configuration of ICCP required for bilateral exchanges.","{423B82DE-E83D-40a8-A4C8-8EA08513C297}",,0,"05/14/13 16:30:26","05/14/13 16:30:26","1.0",0,,,0,0,,,19,"CRC=b3ffc4e3;",0,0
+1791,"DetailedDiagrams",1790,"09/03/15 13:40:11","03/08/19 10:32:57",,"{E563C801-A3FC-411f-A0D4-61F43A7C157B}",,0,"02/04/16 02:45:26","02/04/16 02:45:26","1.0",0,,,0,0,,,,,0,0
+1792,"Feeder",1747,"06/30/16 14:23:28","06/30/16 14:23:28",,"{4CD4EBB9-E213-44df-9BD9-20ECAE4160A8}",,0,,,"1.0",0,,,0,0,,,3,,,
+1793,"EnergyArea",1747,"07/06/16 14:28:05","07/06/16 14:28:05",,"{1B32681C-A297-4a09-9DFC-C7C1C07AACFC}",,0,,,"1.0",0,,,0,0,,,2,,,
+1884,"GenericDataSet",1968,"11/24/14 11:03:43","03/08/19 18:43:31","Contains classes used for generic dataset modelling.","{8FF85768-B48A-4be5-9113-0DD28B347634}",,0,"11/12/15 16:34:05","11/12/15 16:34:05","1.0",0,,,0,0,,,1,"CRC=32b972ee;",0,0
+1885,"DetailedDiagrams",1884,"09/26/15 14:02:52","03/08/19 10:39:37",,"{50A725FC-E4B0-4790-9B0A-6DE3A4F2D3C6}",,0,"11/12/15 16:34:05","11/12/15 16:34:05","1.0",0,,,0,0,,,,,0,0
+1887,"InfAvailabilityPlans",1747,"10/15/16 23:14:27","10/15/16 23:14:27","Contains the planned schedules for equipment availability, primarily intended for future studies.","{F2BCFC39-B533-4a36-B116-464719DAC88A}",,0,,,"1.0",0,,,0,0,,,4,,,
+1968,"Part303",1747,"07/12/17 11:07:22","03/08/19 10:39:00","Part of the canonical CIM published as IEC 61970-303.","{097BFA4A-EAE9-4618-B4D1-896C3B3BB77D}",,0,,,"1.0",0,,,0,0,,,1,,,
+1969,"InfPart303",1747,"07/26/17 15:44:15","07/26/17 15:44:15",,"{500389E9-5C8C-40f4-9EB4-19613576509E}",,0,,,"1.0",0,,,0,0,,,7,,,
+1996,"Dynamics",816,"05/05/08 00:00:00","06/25/17 13:47:00","The CIM dynamic model definitions reflect the most common IEEE or, in the case of wind models, IEC, representations of models as well as models included in some of the transient stability software widely used by utilities. 
+These dynamic models are intended to ensure interoperability between different vendors’ software products currently in use by electric utility energy companies, utilities, Transmission System Operators (TSOs), Regional Transmission Organizations (RTOs), and Independent System Operators (ISOs).  It is important to note that each vendor is free to select its own internal implementation of these models.  Differences in vendor results, as long as they are within accepted engineering practice, caused by different internal representations, are acceptable.
+Unless explicitly stated otherwise, the following modelling conventions are followed:
+- limited integrators are of the non-windup type;
+- it shall be possible to enter a time constant of zero (where it makes sense).
+","{A71B9185-6D48-40f4-B618-485C08C4F269}",,0,"06/30/08 16:31:23","06/30/08 16:31:23","1.0",0,,,0,0,,,2,"CRC=a2d92525;",0,0
+1997,"StandardInterconnections",1996,"04/14/12 15:09:02","06/11/17 01:47:48","This subclause describes the standard interconnections for various types of equipment. These interconnections are understood by the application programs and can be identified based on the presence of one of the key classes with a relationship to the static power flow model: SynchronousMachineDynamics, AsynchronousMachineDynamics, EnergyConsumerDynamics or WindTurbineType3or4Dynamics. 
+The relationships between classes expressed in the interconnection diagrams are intended to support dynamic behaviour described by either standard models or user-defined models.
+In the interconnection diagrams, boxes which are black in colour represent function blocks whose functionality can be provided by one of many standard models or by a user-defined model. Blue boxes represent specific standard models.  A dashed box means that the function block or specific standard model is optional.","{9E32B79D-9C05-4fe4-9518-A32B1C67637A}",,0,"04/28/12 16:26:31","04/28/12 16:26:31","1.0",0,,,0,0,,,1,,0,0
+1998,"StandardModels",1996,"01/17/12 21:51:41","07/22/17 19:43:53","This subclause contains standard dynamic model specifications grouped into packages by standard function block (type of equipment being modelled).
+In the CIM, standard dynamic models are expressed by means of a class named with the standard model name and attributes reflecting each of the parameters necessary to describe the behaviour of an instance of the standard model.","{1BEB429C-BFD0-49c6-9556-AC7BA58C2202}",,0,"04/28/12 16:26:31","04/28/12 16:26:31","1.0",0,,,0,0,,,2,,0,0
+1999,"SynchronousMachineDynamics",1998,"02/24/09 00:00:00","10/07/17 23:41:08","For conventional power generating units (e.g., thermal, hydro, combustion turbine), a synchronous machine model represents the electrical characteristics of the generator and the mechanical characteristics of the turbine-generator rotational inertia.  Large industrial motors or groups of similar motors can be represented by individual motor models which are represented as generators with negative active power in the static (power flow) data.  
+The interconnection with the electrical network equations can differ among simulation tools.  The tool only needs to know the synchronous machine to establish the correct interconnection.  The interconnection with the motor’s equipment could also differ due to input and output signals required by standard models.","{448F8675-D39C-4fe0-9450-2791AE603EFC}",,0,"05/31/10 21:32:46","05/31/10 21:32:46","1.0",0,,,0,0,,,1,,0,0
+2000,"AsynchronousMachineDynamics",1998,"02/07/12 16:22:39","10/07/17 23:45:40","An asynchronous machine model represents a (induction) generator or motor with no external connection to the rotor windings, e.g. a squirrel-cage induction machine. 
+The interconnection with the electrical network equations can differ among simulation tools.  The program only needs to know the terminal to which this asynchronous machine is connected in order to establish the correct interconnection.  The interconnection with the motor’s equipment could also differ due to input and output signals required by standard models.
+The asynchronous machine model is used to model wind generators type 1 and type 2.  For these, normal practice is to include the rotor flux transients and neglect the stator flux transients.","{5D284657-A8B5-4b22-A1BE-60220021422B}",,0,"04/28/12 16:26:32","04/28/12 16:26:32","1.0",0,,,0,0,,,2,,0,0
+2001,"TurbineGovernorDynamics",1998,"02/24/09 00:00:00","06/16/17 23:24:25","The turbine-governor model is linked to one or two synchronous generators and determines the shaft mechanical power (<i>Pm</i>) or torque (<i>Tm</i>) for the generator model.  
+Unlike IEEE standard models for other function blocks, the three IEEE turbine-governor standard models (GovHydroIEEE0, GovHydroIEEE2, and GovSteamIEEE1) are documented in IEEE Transactions, not in IEEE standards. For that reason, diagrams are supplied for those models.
+A 2012 IEEE report, <i><u>Dynamic Models for Turbine-Governors in Power System Studies</u></i>, provides updated information on a variety of models including IEEE, vendor and reliability authority models.  Fully incorporating the results of that report into the CIM dynamics model is a future effort.","{40DA7439-D5DD-4608-85C0-87CF5444B24E}",,0,"05/31/10 21:32:47","05/31/10 21:32:47","1.0",0,,,0,0,,,3,,0,0
+2002,"TurbineLoadControllerDynamics",1998,"02/03/13 18:28:58","02/03/13 18:29:33","A turbine load controller acts to maintain turbine power at a set value by continuous adjustment of the turbine governor speed-load reference.","{F0E43C7F-6E03-4b93-B0AF-2111023CA155}",,0,"02/18/13 08:54:43","02/18/13 08:54:43","1.0",0,,,0,0,,,4,,0,0
+2003,"MechanicalLoadDynamics",1998,"05/04/12 18:30:12","05/05/12 00:29:09","A mechanical load represents the variation in a motor's shaft torque or power as a function of shaft speed.","{54ED4DD8-2593-43f5-9A32-43679D605D36}",,0,"05/05/12 10:46:57","05/05/12 10:46:57","1.0",0,,,0,0,,,5,,0,0
+2004,"ExcitationSystemDynamics",1998,"02/24/09 00:00:00","10/07/17 23:54:10","The excitation system model provides the field voltage (<i>Efd</i>) for a synchronous machine model.  It is linked to a specific generator (synchronous machine). 
+The representation of all limits used by the models (not including IEEE standard models) shall comply with the representation defined in the Annex E of the IEEE 421.5-2005, unless specified differently in the documentation of the model.
+The parameters are different for each excitation system model; the same parameter name can have different meaning in different models.
+","{829F67E7-F698-4aa7-95C2-13C616AB6B78}",,0,"05/31/10 21:32:45","05/31/10 21:32:45","1.0",0,,,0,0,,,6,,0,0
+2005,"OverexcitationLimiterDynamics",1998,"04/19/12 20:49:14","05/04/12 18:31:52","Overexcitation limiters (OELs) are also referred to as <i>maximum excitation limiters </i>and <i>field current limiters. </i>The possibility of voltage collapse in stressed power systems increases the importance of modelling these limiters in studies of system conditions that cause machines to operate at high levels of excitation for a sustained period, such as voltage collapse or system-islanding. Such events typically occur over a long time frame compared with transient or small-signal stability simulations.","{CB5C7172-23DD-4cc0-ACF3-557E0496AFCD}",,0,"04/28/12 16:26:38","04/28/12 16:26:38","1.0",0,,,0,0,,,7,,0,0
+2006,"UnderexcitationLimiterDynamics",1998,"02/02/12 12:10:29","05/04/12 18:33:28","Underexcitation limiters (UELs) act to boost excitation. The UEL typically senses either a combination of voltage and current of the synchronous machine or a combination of real and reactive power. Some UELs utilize a temperature or pressure recalibration feature, in which the UEL characteristic is shifted depending upon the generator cooling gas temperature or pressure. ","{6601D8F5-D2D3-4743-A9D8-51CADC84A53A}",,0,"04/28/12 16:26:39","04/28/12 16:26:39","1.0",0,,,0,0,,,8,,0,0
+2007,"PowerSystemStabilizerDynamics",1998,"02/24/09 00:00:00","10/07/17 23:57:36","The power system stabilizer (PSS) model provides an input (<i>Vs</i>) to the excitation system model to improve damping of system oscillations.  A variety of input signals can be used depending on the particular design.","{15788FE9-6C55-412c-8AB7-F3F1EB004BDF}",,0,"05/31/10 21:32:47","05/31/10 21:32:47","1.0",0,,,0,0,,,9,,0,0
+2008,"DiscontinuousExcitationControlDynamics",1998,"03/31/12 12:13:27","10/07/17 23:57:57","In certain system configurations, continuous excitation control with terminal voltage and power system stabilizing regulator input signals does not ensure that the potential of the excitation system for improving system stability is fully exploited. For these situations, discontinuous excitation control signals can be employed to enhance stability following large transient disturbances.
+<font color=""#0f0f0f"">For additional information please refer to IEEE 421.5-2005, 12.</font>","{510FA576-60DA-4709-96D0-60C754D1875E}",,0,"04/28/12 16:26:39","04/28/12 16:26:39","1.0",0,,,0,0,,,10,,0,0
+2009,"PFVArControllerType1Dynamics",1998,"05/04/12 18:26:21","09/02/17 21:26:20","<font color=""#0f0f0f"">Excitation systems for synchronous machines are sometimes supplied with an optional means of automatically adjusting generator output reactive power (VAr) or power factor (PF) to a user-specified value. This can be accomplished with either a reactive power or power factor controller or regulator.  A reactive power or power factor controller is defined as a PF/VAr controller in IEEE 421.1 as “a control function that acts through the reference adjuster to modify the voltage regulator set point to maintain the synchronous machine steady-state power factor or reactive power at a predetermined value.” </font>
+<font color=""#0f0f0f"">For additional information please refer to IEEE 421.5-2005, 11.</font>","{DB4B66D7-C753-481b-9C15-D0753561B765}",,0,"05/05/12 10:46:47","05/05/12 10:46:47","1.0",0,,,0,0,,,11,,0,0
+2010,"VoltageAdjusterDynamics",1998,"05/04/12 18:27:11","09/03/17 07:03:16","<font color=""#0f0f0f"">A voltage adjuster is a reference adjuster that uses inputs from a reactive power or power factor controller to modify the voltage regulator set point to maintain the synchronous machine steady-state power factor or reactive power at a predetermined value. </font>
+<font color=""#0f0f0f"">For additional information please refer to IEEE 421.5-2005, 11.</font>","{35B78447-A031-4927-A915-5C69304A72D2}",,0,"05/05/12 10:46:47","05/05/12 10:46:47","1.0",0,,,0,0,,,12,,0,0
+2011,"PFVArControllerType2Dynamics",1998,"03/31/12 12:03:59","09/03/17 07:38:56","<font color=""#0f0f0f"">A var/pf regulator is defined as “a synchronous machine regulator that functions to maintain the power factor or reactive component of power at a predetermined value.”  </font>
+<font color=""#0f0f0f"">For additional information please refer to IEEE 421.5-2005, 11.</font>
+<font color=""#0f0f0f"">
+</font>","{9AF74EDB-FFF5-4083-A7D5-48644244A045}",,0,"04/28/12 16:26:39","04/28/12 16:26:39","1.0",0,,,0,0,,,13,,0,0
+2012,"VoltageCompensatorDynamics",1998,"02/10/12 03:14:43","10/07/17 23:59:07","<font color=""#0f0f0f"">Synchronous machine terminal voltage transducer and current compensator models</font> adjust the terminal voltage feedback to the excitation system by adding a quantity that is proportional to the terminal current of the generator.  It is linked to a specific generator (synchronous machine).
+<font color=""#0f0f0f"">Several types of compensation are available on most excitation systems. Synchronous machine active and reactive current compensation are the most common. Either reactive droop compensation and/or line-drop compensation can be used, simulating an impedance drop and effectively regulating at some point other than the terminals of the machine. The impedance or range of adjustment and type of compensation should be specified for different types. </font>
+<font color=""#0f0f0f"">Care shall be taken to ensure that a consistent PU system is utilized for the compensator parameters and the synchronous machine current base.</font>
+<font color=""#0f0f0f"">For further information see IEEE 421.5-2005, 4.</font>
+
+
+<font color=""#0f0f0f"">
+</font>","{7FD04580-1444-4ea3-A69D-D2D00000A4A9}",,0,"04/28/12 16:26:40","04/28/12 16:26:40","1.0",0,,,0,0,,,14,,0,0
+2013,"WindDynamics",1998,"04/09/12 21:36:18","09/03/17 21:41:03","Wind turbines are generally divided into four types, which are currently significant in power systems.  The four types have the following characteristics:
+- type 1: wind turbine with directly grid connected asynchronous generator with fixed rotor resistance (typically squirrel cage);
+- type 2: wind turbine with directly grid connected asynchronous generator with variable rotor resistance;
+- type 3: wind turbines with doubly-fed asynchronous generators (directly connected stator and rotor connected through power converter);
+- type 4: wind turbines connected to the grid through a full size power converter.
+Models included in this package are according to IEC 61400-27-1:2015.","{6EA4C7E4-FDDC-4438-8A1C-12346215E0FA}",,0,"04/28/12 16:26:48","04/28/12 16:26:48","1.0",0,,,0,0,,,15,,0,0
+2014,"LoadDynamics",1998,"02/24/09 00:00:00","10/08/17 00:00:04","Dynamic load models are used to represent the dynamic real and reactive load behaviour of a load from the static power flow model.  
+Dynamic load models can be defined as applying either to a single load (energy consumer) or to a group of energy consumers.  
+Large industrial motors or groups of similar motors can be represented by a synchronous machine model (SynchronousMachineDynamics) or an asynchronous machine model (AsynchronousMachineDynamics), which are usually represented as generators with negative active power output in the static (power flow) data.
+
+
+
+
+
+  ","{4B245477-75CE-4d8d-BBFE-0471D2D7A63D}",,0,"05/31/10 21:32:47","05/31/10 21:32:47","1.0",0,,,0,0,,,16,,0,0
+2015,"HVDCDynamics",1998,"07/08/16 11:31:38","09/17/17 11:25:57","High voltage direct current (HVDC) models.","{7C62349B-D355-4ba0-BE12-91068427292A}",,0,"09/12/16 08:22:21","09/12/16 08:22:21","1.0",0,,,0,0,,,17,,0,0
+2016,"StaticVarCompensatorDynamics",1998,"07/08/16 15:49:58","10/01/16 07:16:15","Static var compensator (SVC) models.","{97871C31-9D61-4b9b-A49A-F63A7DC2DBA5}",,0,"09/12/16 08:22:22","09/12/16 08:22:22","1.0",0,,,0,0,,,18,,0,0
+2017,"InfHVDCDynamics",1998,"07/13/16 00:00:01","07/13/16 00:00:02",,"{4DF22A50-ED55-4083-A159-4BA058A50CD6}",,0,"09/12/16 08:22:22","09/12/16 08:22:22","1.0",0,,,0,0,,,19,,0,0
+2018,"CSC",2017,"07/08/16 11:50:39","07/13/16 00:01:05",,"{C29F669A-3BFC-42d7-9AB1-6F8337D8BA79}",,0,"09/12/16 08:22:22","09/12/16 08:22:22","1.0",0,,,0,0,,,1,,0,0
+2019,"VSC",2017,"07/08/16 11:50:48","07/13/16 00:01:46",,"{B0381296-1B6B-45de-8B97-702885B06E17}",,0,"09/12/16 08:22:22","09/12/16 08:22:22","1.0",0,,,0,0,,,2,,0,0
+2020,"UserDefinedModels",1996,"02/15/13 10:07:22","09/27/17 21:53:32","This subclause contains user-defined dynamic model classes to support the exchange of both proprietary and explicitly defined user-defined models.  
+<u>Proprietary models</u> represent behaviour which, while not defined by a standard model class, is mutually understood by the sending and receiving applications based on the name passed in the .name attribute of the appropriate xxxUserDefined class.  Proprietary model parameters are passed as general attributes using as many instances of the ProprietaryParameterDynamics class as there are parameters.
+<u>Explicitly defined models</u> describe dynamic behaviour in detail in terms of control blocks and their input and output signals.  Note that the classes to support explicitly defined modelling are not currently defined - it is future work intended to also be supported by the family of xxxUserDefined classes.
+Both types of user-defined models use the family of xxxUserDefined classes, which allow a user-defined model to be used:
+- as the model for an individual standard function block (such as a turbine-governor or power system stabilizer) in a standard interconnection model whose other function blocks could be either standard or user-defined.  For an illustration of this form of usage for a proprietary model, see the ExampleFunctionBlockProprietaryModel diagram in subclause 5.5.
+- as the complete representation of a dynamic behaviour model (for an entire synchronous machine, for example) where standard function blocks and standard interconnections are not used at all. For an illustration of this form of usage for a proprietary model, see the ExampleCompleteProprietaryModel diagram in subclause 5.5.","{93B7FCE7-E22B-45f5-81C9-BF67091B1825}",,0,"02/18/13 08:54:50","02/18/13 08:54:50","1.0",0,,,0,0,,,3,,0,0
+2021,"Examples",1996,"02/20/13 17:22:34","02/20/13 23:43:29","Examples illustrating the use of dynamic behaviour models are given in the following diagrams.","{A2D0E510-CA3E-4314-B55C-29C4F3D051A0}",,0,"02/24/13 09:44:03","02/24/13 09:44:03","1.0",0,,,0,0,,,4,,0,0
+2344,"AssetMeas",2359,"09/18/21 16:55:12","09/18/21 16:55:12",,"{01717589-3361-48bb-907E-F8CFBE3A7B9A}",,0,"05/26/22 14:22:56","05/26/22 14:22:56","1.0",0,,,0,0,,,0,,0,0
+2345,"PaymentMetering",2386,"06/09/08 20:47:49","12/09/10 13:13:49","This package is an extension of the Metering package and contains the information classes that support specialised applications such as prepayment metering. These classes are generally associated with the collection and control of revenue from the customer for a delivered service.
+","{027D3F98-0C2D-4ba2-84A8-3DB60760C72A}",,0,"06/09/08 20:47:49","06/09/08 20:47:49","1.0",0,,,0,0,,,10,,0,0
+2346,"Customers",2386,"02/01/09 00:00:00","03/05/20 13:58:23","This package contains the core information classes that support customer billing applications.","{09D51F52-B40C-44cf-88CE-EB44B9E4EB9E}",,0,"08/20/09 00:04:29","08/20/09 00:04:29","1.0",0,,,0,0,,,7,,0,0
+2347,"DetailedDiagrams",2351,"06/09/08 20:47:45","03/05/20 13:58:35",,"{0BF74D73-3FEA-49ff-82E2-E7E4FC965007}",,0,"06/09/08 20:47:45","06/09/08 20:47:45","1.0",0,,,0,0,,,0,,0,0
+2348,"InfTypeAsset",2364,"06/09/08 20:47:51","03/05/20 13:58:32",,"{126D6C14-74BA-454d-86CC-F4E22C8E1448}",,0,"06/09/08 20:47:51","06/09/08 20:47:51","1.0",0,,,0,0,,,9,,0,0
+2349,"InfWork",2364,"06/09/08 20:47:52","03/05/20 13:58:33","The package covers all types of work, including inspection, maintenance, repair, restoration, and construction. It covers the full life cycle including request, initiate, track and record work. Standardized designs (compatible units) are used where possible.
+
+TODO: The following has been copied from a very old version of draft Part 11, so the references are wrong, but we store the knowledge here to reuse later:
+""The Work package is used to define classes related to work. There are several different aspects of work.
+The Work Initiation (Work, Project, Request).
+The Work Design package is used for managing designs (CompatibleUnit, Design, DesignLocation, WorkTask).
+The Work Schedule package is used for the scheduling and coordination of work (AccessPermit, MaterialItem, OneCallRequest, Regulation).
+The Work Closing package is used for tracking costs of work (CostType, LaborItem, WorkCostDetail, VehicleItem).
+The Work Standards package is used for the definition of compatible units (CULaborItem, CUVehicleItem, CUGroup).
+This package is used for inspection and maintenance (InspectionDataSet, Procedure).
+The WorkService package defines Appointment class"".
+","{17E519D6-0834-4012-A020-D6C99BC3AC25}",,0,"06/09/08 20:47:52","06/09/08 20:47:52","1.0",0,,,0,0,,,10,,0,0
+2350,"AssetInfo",2359,"09/18/21 16:54:38","09/18/21 16:54:38",,"{2205DFC3-744B-4b78-A232-ACE8A61E3D44}",,0,"05/26/22 14:22:56","05/26/22 14:22:56","1.0",0,,,0,0,,,0,,0,0
+2351,"InfERPSupport",2364,"06/09/08 20:47:43","03/05/20 13:58:35","The package contains portions of the model defined byEnterprise Resource Planning (ERP) standards like those proposed by the Open Applications Group (OAG). It is provided to facilitate integration among electric utility applications (CIM) and enterprise resource planning (ERP) applications (as defined by OAG). Rather than inventing new CIM classes that accomplish similar functionality as in existing ERP models, the preferred approach is to use and extend ERP classes as appropriate in other packages.
+If a model other that the OAG standard is used as a basis for ERP integration, the utility classes labeld ""Erp..."" should be associated with the appropriate classes of that standard. In fact, definitions of ""Erp..."" classes are based on OAG Nouns to facilitate this process.
+
+TODO: The following has been copied from a very old version of draft Part 11, so the references are wrong, but we store the knowledge here to reuse later:
+""The Enterprise Resource Planning (ERP) Support Package contains portions of the model defined by ERP standards like those proposed by the Open Applications Group (OAG). This package is provided to facilitate integration among electric utility applications (CIM) and enterprise resource planning (ERP) applications (OAG). Rather than inventing new CIM classes that accomplish similar functionality as in existing ERP models, the preferred approach is to use and extend ERP classes as appropriate in other packages.
+If a model other that the OAG standard is used as a basis for ERP integration, the utility classes labeled ""Erp..."" should be associated with the appropriate classes of that standard"".
+","{2548BF66-BC1B-4349-9BAA-BAC4204952F4}",,0,"06/09/08 20:47:43","06/09/08 20:47:43","1.0",0,,,0,0,,,13,,0,0
+2352,"LoadControl",2386,"02/06/09 00:00:00","12/09/10 13:13:17","This package is an extension of the Metering package and contains the information classes that support specialised applications such as demand-side management using load control equipment. These classes are generally associated with the point where a service is delivered to the customer.
+","{2C8E7660-0AE1-49fc-A5A4-854129CB9826}",,0,"08/20/09 00:04:31","08/20/09 00:04:31","1.0",0,,,0,0,,,9,,0,0
+2353,"InfLocations",2364,"06/09/08 20:47:46","03/05/20 13:58:29",,"{3C223F3D-264E-410e-898C-82E54A1FC379}",,0,"06/09/08 20:47:46","06/09/08 20:47:46","1.0",0,,,0,0,,,6,,0,0
+2354,"DetailedDiagrams",2379,"06/09/08 20:47:48","03/05/20 13:58:26","This package contains only diagrams that are never printed in official documents.
+Some are related to pending CIM issues, but the majority are drawn by hand from Metering-related XSDs that are in Part 9 document (Ed.1). Entry points into the schema are filled with green. Non-used associations are light grey.
+","{3C727793-43D9-4ef5-B157-252B92FA4874}",,0,"06/09/08 20:47:48","06/09/08 20:47:48","1.0",0,,,0,0,,,0,,0,0
+2355,"InfCommon",2364,"06/09/08 20:47:42","03/05/20 13:58:28","This package contains functions common for distribution management.
+","{3E8BAB84-78CC-4863-9826-B143EDCFFBB1}",,0,"06/09/08 20:47:42","06/09/08 20:47:42","1.0",0,,,0,0,,,3,,0,0
+2356,"AssetMeas",2386,"01/09/16 16:13:28","06/21/16 10:25:42",,"{3E9FBFDD-879C-4a70-862F-A3506421B44E}",,0,"07/14/16 19:21:29","07/14/16 19:21:29","1.0",0,,,0,0,,,0,,0,0
+2357,"DetailedDiagrams",2355,"06/09/08 20:47:43","03/05/20 13:58:28",,"{43534421-4A16-4e19-AB3E-E9E38BBDDE75}",,0,"06/09/08 20:47:43","06/09/08 20:47:43","1.0",0,,,0,0,,,0,,0,0
+2358,"LoadControl",2359,"09/18/21 16:58:46","09/18/21 16:58:46",,"{53FB6E98-29AC-4ef7-8605-40749B22A0CB}",,0,"05/26/22 14:22:56","05/26/22 14:22:56","1.0",0,,,0,0,,,0,,0,0
+2359,"DocIEC61968",2386,"07/11/09 00:00:00","03/15/22 15:40:07","This package contains only diagrams that are used in the introduction of IEC61968-11 and that should not be printed in its Clause 6 describing the UML model (due to the naming convention, this package will be considered as informative).
+Other specifications may freely reuse some of these diagrams from their templates.
+","{5A92CCC8-D463-4af2-BDD1-EE82064CB8CD}",,0,"08/20/09 00:04:28","08/20/09 00:04:28","1.0",0,,,0,0,,,11,,0,0
+2360,"InfAssetInfo",2364,"06/09/08 20:47:36","03/05/20 13:58:31",,"{64B41E47-775F-4ec7-A068-4204B9810D7E}",,0,"06/09/08 20:47:36","06/09/08 20:47:36","1.0",0,,,0,0,,,8,,0,0
+2361,"Assets",2386,"02/01/09 00:00:00","03/05/20 13:58:20","This package contains the core information classes that support asset management applications that deal with the physical and lifecycle aspects of various network resources (as opposed to power system resource models defined in IEC61970::Wires package, which support network applications).
+","{6518C7D6-2509-431c-AB1A-02EFAFCE7A51}",,0,"08/20/09 00:04:29","08/20/09 00:04:29","1.0",0,,,0,0,,,4,,0,0
+2362,"DetailedDiagrams",2361,"05/04/16 11:36:30","03/05/20 13:58:20",,"{653921C3-50E9-4288-8CF2-70A9A7A4BCCE}",,0,"07/14/16 19:21:34","07/14/16 19:21:34","1.0",0,,,0,0,,,0,,0,0
+2363,"DetailedDiagrams",2374,"10/14/12 21:01:36","03/05/20 13:58:22",,"{68540E77-6D76-4f38-923D-807DCA9EBF16}",,0,"07/14/16 19:21:35","07/14/16 19:21:35","1.0",0,,,0,0,,,0,,0,0
+2364,"InfIEC61968",2386,"02/01/09 00:00:00","03/05/20 13:58:35","This package and its subpackages contain informative (unstable) elements of the model, expected to evolve a lot or to be removed, and not published as IEC document yet. Some portions of it will be reworked and moved to normative packages as the need arises, and some portions may be removed.
+WG14 does not generate documentation for this informative portion of the model.
+","{6D361F11-F6D2-4e79-972E-9E34AA663CA4}",,0,"08/20/09 00:04:32","08/20/09 00:04:32","1.0",0,,,0,0,,,12,,0,0
+2365,"InfCustomers",2364,"06/09/08 20:47:41","03/05/20 13:58:33","The package is used to define detailed customer models.","{74D05A57-F7EC-4a08-8CF8-969FC5C422CA}",,0,"06/09/08 20:47:41","06/09/08 20:47:41","1.0",0,,,0,0,,,11,,0,0
+2366,"Sandbox",2364,"08/29/11 16:28:15","03/05/20 13:58:28","This package contains informative classes (new and old) that we are working on in DCIM12 and that should be promoted to normative as soon as we deem them stable enough.
+We did not rename existing Inf*** packages on purpose, because we sometimes refer to them and their classes in issues. Package below this sandbox will disappear, as soon as their content moves to normative.","{86F87146-4CE0-45b6-B677-F382FCEABB08}",,0,"09/04/11 10:22:32","09/04/11 10:22:32","1.0",0,,,0,0,,,1,,0,0
+2367,"DetailedDiagrams",2385,"10/24/09 00:00:00","03/05/20 13:58:14",,"{934452D7-6552-4d12-8FC9-AF633C1F09A7}",,0,"02/10/10 18:52:16","02/10/10 18:52:16","1.0",0,,,0,0,,,0,,0,0
+2368,"DetailedDiagrams",2378,"12/26/16 10:42:46","03/05/20 13:58:15",,"{9AA0614D-1385-4543-8C20-5813B283A06E}",,0,"06/20/17 10:21:33","06/20/17 10:21:33","1.0",0,,,0,0,,,0,,0,0
+2369,"DetailedDiagrams",2383,"06/09/08 20:47:39","03/05/20 13:58:30",,"{9ACEF8E5-29A7-49e7-BC12-7A499F37A272}",,0,"06/09/08 20:47:39","06/09/08 20:47:39","1.0",0,,,0,0,,,0,,0,0
+2370,"DER",2386,"05/24/16 09:35:55","05/24/16 09:39:49",,"{9EF99BBA-443D-4383-9B81-5E50218D0209}",,0,"07/14/16 19:21:30","07/14/16 19:21:30","1.0",0,,,0,0,,,0,,0,0
+2371,"Customers",2359,"09/18/21 16:57:36","09/18/21 16:57:36",,"{A15AC8FB-EEE5-4c3b-9BDC-7DE9FE1E4209}",,0,"05/26/22 14:22:56","05/26/22 14:22:56","1.0",0,,,0,0,,,0,,0,0
+2372,"Common",2359,"09/18/21 16:51:18","09/18/21 16:51:18",,"{AF5908B2-3903-40fe-A282-4A9356019B0B}",,0,"05/26/22 14:22:56","05/26/22 14:22:56","1.0",0,,,0,0,,,0,,0,0
+2373,"Work",2359,"09/18/21 16:56:43","09/18/21 16:56:43",,"{B6B4D9ED-F0D2-4fc4-94F6-A00B2AD446E9}",,0,"05/26/22 14:22:56","05/26/22 14:22:56","1.0",0,,,0,0,,,0,,0,0
+2374,"Work",2386,"02/01/09 00:00:00","03/05/20 13:58:22","This package contains the core information classes that support work management and network extension planning applications.","{B70CA547-A79D-4aac-BBDC-74DAE769AE67}",,0,"08/20/09 00:04:29","08/20/09 00:04:29","1.0",0,,,0,0,,,6,,0,0
+2375,"Assets",2359,"09/18/21 16:54:08","09/18/21 16:54:08",,"{B70E22AC-EE8B-4d91-9992-78C12A1ECE80}",,0,"05/26/22 14:22:56","05/26/22 14:22:56","1.0",0,,,0,0,,,0,,0,0
+2376,"DER",2359,"09/18/21 16:55:57","09/18/21 16:55:57",,"{BAAC5E38-12D4-4466-A8E1-9F167294146D}",,0,"05/26/22 14:22:56","05/26/22 14:22:56","1.0",0,,,0,0,,,0,,0,0
+2377,"InfWiresExt",2364,"02/18/12 13:13:33","03/05/20 13:58:28",,"{C5B06802-9987-4648-AB20-57391B09A164}",,0,"03/02/12 09:34:16","03/02/12 09:34:16","1.0",0,,,0,0,,,2,,0,0
+2378,"Operations",2386,"08/28/11 01:53:37","03/05/20 13:58:15","This package contains the core information classes that support operations and outage management applications.","{CE6EBADC-B316-4fe1-AC5C-D4888139657D}",,0,"09/04/11 10:22:32","09/04/11 10:22:32","1.0",0,,,0,0,,,3,,0,0
+2379,"Metering",2386,"06/09/08 20:47:47","04/24/13 20:09:04","This package contains the core information classes that support end device applications with specialized classes for metering and premises area network devices, and remote reading functions. These classes are generally associated with the point where a service is delivered to the customer.","{D6DF2C49-9FF2-428e-97B0-B5F4709BE7BE}",,0,"06/09/08 20:47:47","06/09/08 20:47:47","1.0",0,,,0,0,,,8,,0,0
+2380,"Operations",2359,"09/18/21 16:52:17","09/18/21 16:52:17",,"{DDFA0A08-6BAA-49b3-BA08-49474DC1E762}",,0,"05/26/22 14:22:56","05/26/22 14:22:56","1.0",0,,,0,0,,,0,,0,0
+2381,"InfOperations",2364,"06/09/08 20:47:48","03/05/20 13:58:28",,"{DE278B9B-E363-4814-A0F5-525A8202AE12}",,0,"06/09/08 20:47:48","06/09/08 20:47:48","1.0",0,,,0,0,,,5,,0,0
+2382,"AssetInfo",2386,"02/01/09 00:00:00","03/05/20 13:58:21","This package is an extension of Assets package and contains the core information classes that support asset management and different network and work planning applications with specialized AssetInfo subclasses. They hold attributes that can be referenced by not only Asset-s or AssetModel-s but also by ConductingEquipment-s.
+","{DE6246EF-E71A-46da-BE5A-6A296C03DADD}",,0,"08/20/09 00:04:29","08/20/09 00:04:29","1.0",0,,,0,0,,,5,,0,0
+2383,"InfAssets",2364,"06/09/08 20:47:37","03/05/20 13:58:30","The package is used to define asset-level models for objects. Assets may be comprised of other assets and may have relationships to other assets. Assets also have owners and values. Assets may also have a relationship to a PowerSystemResource in the Wires model.
+
+TODO: The following has been copied from a very old version of draft Part 11, so the references are wrong, but we store the knowledge here to reuse later:
+""Assets are the basic units which define a physical infrastructure. PowerSystemResources are logical objects meaningful to operations which are constructed from one or more Assets, although PowerSystemResources are not required to specifiy their component Assets.
+The Asset package is comprosed of several packages. The key concepts of an Asset are as follows:
+<ul>
+	<li>Assets can have names, through inheritance to the Naming package</li>
+	<li>Assets are physical entities which have a lifecycle</li>
+	<li>One or more assets can be associated to create a PowerSystemResource</li>
+	<li>Assets can be grouped (aggregated) with other Assets</li>
+	<li>Assets are typically either 'point' or 'linear' assets, which relate to physical geometry</li>
+	<li>Assets have a close relationship to Work as a consequence of their lifecycle</li>
+</ul>
+The following sections describe the packages in the Assets package.
+The AssetBasics package defines the relationship between Asset and other classes, such as Organization, PowerSystemResource and Document.
+Point assets are those assets whose physical location can be described in terms of a single coordinate, such as a pole or a switch.
+Linear assets are those assets whose physical location is best described in terms of a line, plyline or polygon.
+Asset work triggers are used to determine when inspection and/or maintenance are required for assets"".
+","{E9801E7A-D817-48da-B8F0-8328EA11731F}",,0,"06/09/08 20:47:37","06/09/08 20:47:37","1.0",0,,,0,0,,,7,,0,0
+2384,"Metering",2359,"09/18/21 16:58:21","09/18/21 16:58:21",,"{EB7779CE-05AC-4258-93BD-F75D13F1A725}",,0,"05/26/22 14:22:56","05/26/22 14:22:56","1.0",0,,,0,0,,,0,,0,0
+2385,"Common",2386,"02/01/09 00:00:00","02/06/09 14:02:31","This package contains the information classes that support distribution management in general.","{EE877146-D323-4066-AB0A-FCE1513C20A4}",,0,"08/20/09 00:04:27","08/20/09 00:04:27","1.0",0,,,0,0,,,2,,0,0
+2386,"IEC61968",2,"06/09/08 20:47:36","03/15/22 15:23:23","The IEC 61968 subpackages of the CIM are developed, standardized and maintained by the UCA community including its working groups and task forces.
+Currently, normative parts of the model support the needs of information exchange defined in IEC 61968-3, IEC 61968-4, IEC 61968-5, IEC 61968-6, IEC 61968-8, IEC 61968-9 and in IEC 61968-13.
+","{F020E775-00E6-4716-A216-BDD5E2FF16F5}",,0,"06/09/08 20:47:36","06/09/08 20:47:36","1.0",0,,,0,0,,,2,"CRC=9c1f8f10;",0,0
+2387,"DetailedDiagrams",2382,"03/11/16 21:14:59","03/05/20 13:58:21",,"{F02FD3A8-0073-43d7-88B7-E2490C4E4FE4}",,0,"07/14/16 19:21:35","07/14/16 19:21:35","1.0",0,,,0,0,,,0,,0,0
+2388,"InfMetering",2364,"02/19/12 11:51:39","03/05/20 13:58:33",,"{F87C4C06-6BA4-4c1c-B890-EBF139B8794F}",,0,"03/02/12 09:34:21","03/02/12 09:34:21","1.0",0,,,0,0,,,12,,0,0
+2389,"InfNewAssets",2366,"08/30/11 16:03:38","03/05/20 13:58:28",,"{F9220201-4B17-4f3b-AA2B-EC480BDCA882}",,0,"09/04/11 10:22:33","09/04/11 10:22:33","1.0",0,,,0,0,,,4,,0,0
+2390,"PaymentMetering",2359,"09/18/21 16:57:58","09/18/21 16:57:58",,"{F933C809-F3AC-437f-8CFE-E6E0B0F12DE4}",,0,"05/26/22 14:22:56","05/26/22 14:22:56","1.0",0,,,0,0,,,0,,0,0
+2391,"DetailedDiagrams",2345,"06/09/08 20:47:50","03/05/20 13:58:27","This package contains only diagrams that are never printed in official documents.
+Diagrams are drawn by hand from PaymentMetering-related XSDs that are in Part 9 Ed.1 document. Entry points into the schema are filled with green. Non-used associations are light grey.
+","{FE9D954A-9A86-48e9-94AE-85BB3720392A}",,0,"06/09/08 20:47:50","06/09/08 20:47:50","1.0",0,,,0,0,,,0,,0,0
+2393,"EnvDomain",2407,"05/27/16 17:16:42","05/27/16 17:16:42",,"{02E1C073-74BE-457f-B0A6-FC8AE00A1681}",,0,"07/05/16 00:19:09","07/05/16 00:19:09","1.0",0,,,0,0,,,2,,0,0
+2394,"CongestionRevenueRights",2400,"02/05/11 18:14:49","09/24/10 11:55:32","Congestion rent is a major, highly volatile charge currently faced by many participants in the LMP-based electrical energy markets. For this reason, the ISOs offer congestion revenue rights (CRR), also known as financial transmission rights or transmission congestion contracts. These are financial instruments that allow market participants to hedge against congestion charges when they schedule their generation, load and bilateral energy transactions.
+","{183825EA-CEBE-4df4-902F-35523ED8F6D7}",,0,"02/05/11 18:14:49","02/05/11 18:14:49",,0,,,0,0,,,1,,0,0
+2395,"MarketCommon",2416,"02/15/11 00:00:00","10/28/16 11:26:32","This package contains the common objects shared by MarketManagement, MarketOperations and Environmental packages.
+","{2194B080-D2C6-41dc-99F4-9FF3984EC186}",,0,"03/15/11 13:40:38","03/15/11 13:40:38","1.0",0,,,0,0,,,2,,0,0
+2396,"MktDomain",2400,"09/30/10 00:00:00","09/30/10 00:00:00","The MktDomain package is a data dictionary of quantities and units that define datatypes for attributes (properties) that may be used by any class in any other package within MarketOperations.
+","{21A49697-6B5A-4e13-8499-8A2191CFCE84}",,0,"02/05/11 18:14:49","02/05/11 18:14:49","1.0",0,,,0,0,,,6,,0,0
+2397,"DetailedDiagrams",2409,"02/15/11 00:00:00","02/15/11 00:00:00",,"{2344E1C7-F448-4875-9BFD-BFC62D11FCA6}",,0,"03/15/11 13:40:42","03/15/11 13:40:42","1.0",0,,,0,0,,,0,,0,0
+2398,"InfIEC62325",2416,"12/23/10 00:00:00","03/03/11 10:44:27",,"{24305F28-EA82-4ffd-B4E1-454FDB3E2C36}",,0,"02/05/11 18:14:58","02/05/11 18:14:58","1.0",0,,,0,0,,,6,,0,0
+2399,"InfMarketOperations",2398,"10/01/10 00:00:00","12/23/10 16:46:30",,"{25E6DE52-C4E1-4f13-9B34-95F06129D6A1}",,0,"02/05/11 18:15:00","02/05/11 18:15:00","1.0",0,,,0,0,,,4,,0,0
+2400,"MarketOperations",2416,"02/05/11 18:14:49","02/05/11 18:14:49","This package contains all core CIM Market Extensions required for market operations systems.
+","{2D65E587-B530-4ca3-AF8F-86C72F1D5D50}",,0,"02/05/11 18:14:49","02/05/11 18:14:49",,0,,,0,0,,,4,,0,0
+2401,"MarketQualitySystem",2400,"02/05/11 18:14:53","09/24/10 11:57:07","Post-market accounting, calculation and meter data corrections to reduce invoicing errors and disputes. Reduces manual validation, verification and correction of transactional data that could affect market settlements. Republishing of market results with affected data corrected.
+","{2E615271-FBED-4feb-B966-C26B1134823F}",,0,"02/05/11 18:14:53","02/05/11 18:14:53",,0,,,0,0,,,4,,0,0
+2402,"DetailedDiagrams",2434,"02/15/11 00:00:00","02/15/11 00:00:00",,"{34FAC046-85BD-493a-A53B-1A12894D20DB}",,0,"03/15/11 13:40:40","03/15/11 13:40:40","1.0",0,,,0,0,,,0,,0,0
+2403,"ParticipantInterfaces",2400,"02/05/11 18:14:55","09/24/10 11:59:18","Market participant interfaces for bids and trades.
+","{3A7DCF28-B7A5-424f-BB0A-560014D3974A}",,0,"02/05/11 18:14:55","02/05/11 18:14:55",,0,,,0,0,,,7,,0,0
+2404,"DetailedDiagrams",2398,"01/07/11 00:00:00","01/09/11 09:49:10",,"{452D14E5-70EE-4f90-95CD-9CAD1DBC703E}",,0,"02/05/11 18:14:48","02/05/11 18:14:48","1.0",0,,,0,0,,,7,,0,0
+2405,"DetailedDiagrams",2395,"03/25/11 00:00:00","03/25/11 00:00:00",,"{49DF8E2F-4514-44d4-BE80-4AE959491C00}",,0,"08/10/11 11:37:44","08/10/11 11:37:44","1.0",0,,,0,0,,,0,,0,0
+2406,"DetailedDiagrams",2394,"02/15/11 00:00:00","02/15/11 00:00:00",,"{4D853164-8AC8-4ba4-B547-1FB2398C1A02}",,0,"03/15/11 13:40:39","03/15/11 13:40:39","1.0",0,,,0,0,,,0,,0,0
+2407,"Environmental",2416,"06/06/11 00:00:00","09/08/16 15:04:02",,"{4F65E356-1F62-4781-A4B2-857643E94ADB}",,0,"01/11/13 14:27:24","01/11/13 14:27:24","1.0",0,,,0,0,,,5,"CRC=65f20206;",0,0
+2408,"DetailedDiagrams",2421,"02/15/11 00:00:00","02/15/11 00:00:00",,"{5EA95114-B8F1-4ce0-8074-CDB069FDF67B}",,0,"03/15/11 13:40:53","03/15/11 13:40:53","1.0",0,,,0,0,,,0,,0,0
+2409,"ExternalInputs",2413,"02/05/11 18:14:53","09/24/10 11:58:10","Inputs to the market system from external sources.","{60C81C80-9E0F-4484-95EC-4DBA653914B7}",,0,"02/05/11 18:14:53","02/05/11 18:14:53",,0,,,0,0,,,1,,0,0
+2410,"InfMarketOpCommon",2398,"10/30/14 09:22:42","10/30/14 09:22:42",,"{63434AB3-A3E0-4853-9CB4-3432FD9EA2F5}",,0,"07/01/16 11:01:51","07/01/16 11:01:51","1.0",0,,,0,0,,,0,,0,0
+2411,"InfMarketResults",2398,"03/25/11 00:00:00","03/25/11 00:00:00",,"{70940F3E-04B0-4747-8EF6-0E222B29C2FE}",,0,"08/10/11 11:37:55","08/10/11 11:37:55","1.0",0,,,0,0,,,5,,0,0
+2412,"DetailedDiagrams",2429,"04/25/11 00:00:00","04/25/11 00:00:00",,"{770DA343-B0FD-4028-97BF-596C8AD23FD2}",,0,"08/10/11 11:37:44","08/10/11 11:37:44","1.0",0,,,0,0,,,0,,0,0
+2413,"MarketSystem",2400,"02/05/11 18:14:53","09/24/10 11:57:45","Market results and external inputs consumed by markets.
+","{7710FAF5-3EB3-45aa-8719-083DE43F0A7A}",,0,"02/05/11 18:14:53","02/05/11 18:14:53",,0,,,0,0,,,5,,0,0
+2414,"MarketPlan",2400,"02/05/11 18:14:53","09/24/10 11:56:42","Market plan definitions for planned markets, planned market events, actual market runs, actual market events.
+","{78334671-413D-45ef-9151-795D865E6E26}",,0,"02/05/11 18:14:53","02/05/11 18:14:53",,0,,,0,0,,,3,,0,0
+2415,"InfCongestionRevenueRights",2398,"03/28/11 00:00:00","03/28/11 00:00:00",,"{78694811-BA98-46d0-8240-F7474E3AA214}",,0,"08/10/11 11:37:53","08/10/11 11:37:53","1.0",0,,,0,0,,,1,,0,0
+2416,"IEC62325",2,"12/23/10 00:00:00","09/05/17 12:24:14","The IEC 62325 subpackages of the CIM are developed, standardized and maintained by the IEC TC57.
+","{7E17978D-C3C1-419d-ACA8-48AC1E690B51}",,0,"02/05/11 18:14:47","02/05/11 18:14:47","1.0",0,,,0,0,,,3,"CRC=4a31ba6a;",0,0
+2417,"InfReferenceData",2398,"10/30/14 08:39:01","10/30/14 08:39:01",,"{84D0D686-974E-4e70-8A25-93EEE6A54988}",,0,"07/01/16 10:51:47","07/01/16 10:51:47","1.0",0,,,0,0,,,0,,0,0
+2418,"InfEnergyScheduling",2398,"02/05/11 18:14:48","02/15/11 09:39:25","This package provides the capability to schedule and account for transactions for the exchange of electric power between companies. It includes transations for megawatts which are generated, consumed, lost, passed through, sold and purchased. These classes are used by Accounting and Billing for Energy, Generation Capacity, Transmission, and Ancillary Services. ","{A08EDD43-307E-49c0-8A6C-667ACCD9CAC1}",,0,"02/05/11 18:14:48","02/05/11 18:14:48",,0,,,0,0,,,8,,0,0
+2419,"DetailedDiagrams",2407,"02/25/16 12:43:37","02/25/16 12:43:37",,"{AB721726-0159-4ec2-8F79-55F3430046F5}",,0,"05/20/16 15:17:43","05/20/16 15:17:43","1.0",0,,,0,0,,,1,,0,0
+2420,"InfReservation",2398,"02/05/11 18:14:58","02/15/11 09:39:04",,"{B5F2CF0F-D405-4ca5-866A-6EB093CA37F8}",,0,"02/05/11 18:14:58","02/05/11 18:14:58",,0,,,0,0,,,10,,0,0
+2421,"ReferenceData",2400,"02/05/11 18:14:56","09/24/10 11:59:45","Market static reference data.
+","{B6A20E36-8969-4657-B90F-000277DAC6C4}",,0,"02/05/11 18:14:56","02/05/11 18:14:56",,0,,,0,0,,,8,,0,0
+2422,"InfParticipantInterfaces",2398,"03/29/11 00:00:00","03/29/11 00:00:00",,"{B7690580-EDC9-4a72-831E-F41D6CF75D4A}",,0,"08/10/11 11:37:55","08/10/11 11:37:55","1.0",0,,,0,0,,,6,,0,0
+2423,"DetailedDiagrams",2401,"02/15/11 00:00:00","02/15/11 00:00:00",,"{B7AA80E1-947D-4c31-AD6F-3A6F78325237}",,0,"03/15/11 13:40:41","03/15/11 13:40:41","1.0",0,,,0,0,,,0,,0,0
+2424,"InfDomain",2398,"01/19/11 00:00:00","01/19/11 00:00:00",,"{B9EE7EDA-E0CD-4c34-8FDC-5888CE1D50E0}",,0,"02/05/11 18:14:58","02/05/11 18:14:58","1.0",0,,,0,0,,,2,,0,0
+2425,"DetailedDiagrams",2396,"02/15/11 00:00:00","02/15/11 00:00:00",,"{BD30E5D1-B974-45bc-A46A-9F6928D6FC34}",,0,"03/15/11 13:40:49","03/15/11 13:40:49","1.0",0,,,0,0,,,0,,0,0
+2426,"DetailedDiagrams",2403,"02/15/11 00:00:00","02/15/11 00:00:00",,"{BDE05566-EF9F-4571-BFD8-1E32C414ED74}",,0,"03/15/11 13:40:50","03/15/11 13:40:50","1.0",0,,,0,0,,,0,,0,0
+2427,"DocIEC62325",2416,"04/25/11 00:00:00","04/25/11 00:00:00",,"{BFBBAB72-9D53-48a1-B4D3-F1FE45940C16}",,0,"08/10/11 11:37:44","08/10/11 11:37:44","1.0",0,,,0,0,,,1,,0,0
+2428,"InfFinancial",2398,"02/05/11 18:14:49","02/15/11 09:39:19","This package is responsible for Settlement and Billing. These classes represent the legal entities who participate in formal or informal agreements.","{C2A5377E-AC73-4b31-BA05-7C6D8900F469}",,0,"02/05/11 18:14:49","02/05/11 18:14:49",,0,,,0,0,,,9,,0,0
+2429,"MarketManagement",2416,"12/03/10 00:00:00","12/03/10 00:00:00","This package contains all core CIM Market Extensions required for market management systems.
+","{CB54CF00-9A30-4481-A696-FCB1BB1841E4}",,0,"02/15/11 12:53:03","02/15/11 12:53:03","1.0",0,,,0,0,,,3,,0,0
+2430,"MarketResults",2413,"02/05/11 18:14:54","09/24/10 11:58:43","Results from the execution of a market.
+","{DE03C327-EA1F-43be-9490-41A7C740FA0A}",,0,"02/05/11 18:14:54","02/05/11 18:14:54",,0,,,0,0,,,2,,0,0
+2431,"InfExternalInputs",2398,"01/21/11 00:00:00","01/21/11 00:00:00",,"{E1115CC9-35BB-493e-A4C4-B7E41F25A0AC}",,0,"02/05/11 18:15:00","02/05/11 18:15:00","1.0",0,,,0,0,,,3,,0,0
+2432,"DetailedDiagrams",2430,"02/15/11 00:00:00","02/15/11 00:00:00",,"{F7C1FCDA-231C-4303-A145-72BFDAE4CA74}",,0,"03/15/11 13:40:45","03/15/11 13:40:45","1.0",0,,,0,0,,,0,,0,0
+2433,"DetailedDiagrams",2414,"02/15/11 00:00:00","02/15/11 00:00:00",,"{F8E9C1E6-6DA9-4a97-B335-DC0C19E67229}",,0,"03/15/11 13:40:40","03/15/11 13:40:40","1.0",0,,,0,0,,,0,,0,0
+2434,"MarketOpCommon",2400,"10/14/10 00:00:00","02/15/11 11:12:00","This package contains the common objects shared by MarketOperations packages.
+","{FCAD9A25-8D61-4b14-8D18-D988C0D98E52}",,0,"02/05/11 18:14:47","02/05/11 18:14:47","1.0",0,,,0,0,,,2,,0,0
+2436,"PackageDependencies",2,"01/08/09 00:00:00","05/26/22 13:58:24","This package shows all the root level subpackage dependencies of the combined CIM model.","{FDFFB5A3-38EB-404f-83EC-1F62FC479DC2}",,0,"02/04/09 22:52:52","02/04/09 22:52:52","1.0",0,,,0,0,,,4,"CRC=6337ada;",0,0
